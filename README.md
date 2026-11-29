@@ -74,11 +74,11 @@ four shards of about 3,300, one per person.
    .venv/bin/python scripts/stop_reason_llm.py all --shard k/4
    ```
    It stops by itself when the day's quota is used up and continues where it left off next time. A shard takes
-   about 2 days.
-3. After each run, commit and push `data/labels/stop_reasons/llm/all_gemini-2-5-flash_batch-100_shard-k-of-4.csv`.
+   at least 2 days: when Gemini is busy, timed-out requests seem to count toward the 20 as well.
+3. After each run, commit and push `data/labels/stop_reasons/llm/all_gemini-3-8-flash_batch-100_shard-k-of-4.csv`.
 
 Don't change the model or `LLM_BATCH_SIZE`: the labels have to come from the same setup notebook 07 validates
-(`sample_gemini-2-5-flash_batch-100.csv`).
+(`sample_gemini-3-8-flash_batch-100.csv`). Gemini 2.5 Flash, used at first, is no longer available to new API keys.
 
 ## Leakage warning
 
