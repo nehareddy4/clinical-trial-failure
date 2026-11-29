@@ -89,7 +89,7 @@ class LLM:
                     time.sleep(min(delay, 600))
                     continue
                 raise SystemExit(f"HTTP {e.code} from {self.base}: {detail}")
-            except (urllib.error.URLError, TimeoutError) as e:
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
                 print(f"  connection problem ({e}); retrying")
                 time.sleep(10 * 2 ** attempt)
         raise SystemExit("Giving up after repeated errors. Re-run later; finished batches are saved.")
