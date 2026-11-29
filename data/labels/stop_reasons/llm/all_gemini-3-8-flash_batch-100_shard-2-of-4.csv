@@ -1,0 +1,508 @@
+id,primary_reason,enrollment_problem,text,model,labeled_at
+000bc5fbb0f2,enrollment,Y,Only enrolled 10 participants over 9 months which is less then anticipated (75).,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+001f46eac6b0,unclear,N,Please Detailed Description for termination reason.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+00339e750d60,other,Y,The study has been terminated due to changed clinical conditions and too few patients available,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+00446802d257,enrollment,Y,"Significantly lower accrual rate than anticipated, time constraints.",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+005f39bf58f8,enrollment,Y,The study was terminated early due to challenges in recruitment. The decision to terminate the study was not related to any safety issues or concerns.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+007b4e1e6017,enrollment,Y,"Following DMC review, due to slow recruitment of evaluable patients.",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0088ee201193,funding,N,Novartis terminated funding,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+00a8c546c50d,enrollment,Y,Study closed to enrollment due to low accrual.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+00c0ff8afe5f,other,N,Publication of a similar study. Not ethical to continue.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+00d8441dfebc,safety,N,skin irritation caused by device,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+00fdc42d44c0,enrollment,Y,This study was prematurely terminated due to low enrollment,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0102d038b291,safety,N,Based on the safety events and evidence of biologic activity without sustained clinical responses the Sponsor finds the risk/benefit analysis unfavorable for patients and has terminated the study.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0116a194bbc1,enrollment,Y,Slow enrollment and reached number needed for analysis.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+014b4595248a,business,N,Decision made to not move forward with Phase II portion of trial,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+016479a0d600,funding,N,Funding closed.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+017ad47e7b7e,enrollment,Y,Insufficient enrollment; No safety concerns,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+01904b808384,enrollment,Y,Study was not terminated for any safety concerns; it was stopped early due to inability to enroll patients in a timely manner and retain patients on study for the entire duration,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+01a35223bdd9,other,N,The study purpose has been achieved,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+01b9be720d7f,enrollment,Y,Terminated due to slow enrollment.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+01c18674e02b,unclear,N,Terminée,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+01cb2ae4cb9a,enrollment,Y,failure to recruit enough number of participants,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+01dc460c500b,enrollment,Y,It was decided to discontinuate the study due to a very low recruitment.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+01f13f1b2dda,operational,N,"Student performing study left Mayo Clinic, no funds to continue study.",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+01fb20ed48b1,operational,N,Drug support withdrawn,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+02121a28235f,covid,N,"Due to restrictions imposed by the COVID-19 pandemic and difficulty of partcipants' adhesion, we chose to stop the data collection and suspend the project.",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+021c5633aa0b,enrollment,Y,Inadequate enrollment. Key study personnel transitioned to a different role.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+022cacf7ff39,enrollment,Y,Failed to meet recruitment target due to multitude of factors (strict eligibility criteria and lack of clinician and participant engagement),gemini-3.8-flash,2026-11-29T17:32:02+00:00
+02490a9fdc4e,other,N,FDA approval,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+024dfdc8f750,enrollment,Y,This trial was terminated early due to lack of recruitment.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+025cfab8e4cc,other,N,Development of next-generation device,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+026952f129a1,safety,N,Participants constantly reported knee pain.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0288fce19f60,covid,Y,Recruitment for this study was halted in February 2020 due to the COVID-19 pandemic. The study team was unable to continue enrollment due to decreased volumes (and the fact that COVID-19 mimics some of the signs and symptoms of severe sepsis),gemini-3.8-flash,2026-11-29T17:32:02+00:00
+02a04c867b80,enrollment,Y,Insufficient recruits,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+02b06ce548f0,unclear,N,DSMC reviewed results of 26 subjects. New randomizations were stopped. Already randomized subjects were followed up to W40.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+02c9d244fe1d,enrollment,Y,The study was stopped due to low enrollment.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+02d4257376e1,covid,Y,The study experienced lower accrual rates after the onset of COVID. Upon review of the collected data it was deemed that an adequate amount of subjects has been enrolled to date to assess study aims.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+02e5fd5d2c34,unclear,N,Study was prematurely terminated.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+02f5be441f41,enrollment,Y,Suboptimal Recruitment,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+02fd6b51cf1c,funding,N,No funding stopped recruitment march 2014 with only 14 enrolled,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0306da1dbfa3,enrollment,Y,study stopped because of lack of recruitment,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+03224745fb91,operational,N,Termination is due to a combination of a device defect potentially impacting the quality of the AD 923 IMP and a major change in corporate strategy.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0348a3ba0755,enrollment,Y,Due to enrolment challenge,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+034f2670df64,efficacy,Y,DLBCL and FL cohorts met the pre-specified futility criteria and will not proceed. The MCL cohort was terminated due to slow recruitment and aggressive disease.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+03604d9655e2,other,N,Subjects discontinued study,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+036ec2c7c0e7,funding,N,Study terminated due to financial status of sponsor.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+03810a5cd5ca,enrollment,Y,Recruitment failed due to lack of subjects meeting the eligibility criteria,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0391a2b41a65,enrollment,Y,enrollment failure (only 29 patients were enrolled during the study period),gemini-3.8-flash,2026-11-29T17:32:02+00:00
+039cc29bdf57,enrollment,Y,Recuitment target for patient enrollment was not met.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+03b53c5383a9,enrollment,Y,Declining cases of COVID in New York due to vaccinations and new treatments for outpatient management,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+03c7772abc96,other,N,Parent study CIS001 was completed,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+03e0e944420e,covid,Y,The sponsor has requested to end the study prematurely due to the accumulation of delays caused by COVID-19 as potential participants were hesitant to allow staff members into their homes or stay at the hospital per the study design.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+03ea07dc62f3,operational,N,It was not practical to continue recruiting due to lack of human resources,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+03f9580065ee,operational,N,Issues in supply of IP,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+04070946b330,covid,N,Restrictions due to COVID-19,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+041b3367baee,enrollment,Y,insufficient patient recruitment,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+043529b0ee12,operational,N,Isotope (FMISO) production is no longer available in our country.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+044cf55c3d4d,business,N,The study was terminated early due to company reasons.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+045a778c2cd7,efficacy,N,"An interim analysis, planned because of the influence of the COVID-lockdown, showed the LCM mouthwash did not affect the incidence of Ng, Ct and syphilis.",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+046e0efef2e6,covid,N,Temporarily paused due to COVID-19 and expected to resume. This is not a suspension of IRB approval. PI has left the institution.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+048d6379ed7a,other,N,"50cc TAH-t received FDA approval March 5, 2020.",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+049670fe2752,enrollment,Y,Recruitment goal not met,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+04af56c02ea1,enrollment,Y,Funding associated with enrollment milestones was withdrawn by Sponsor.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+04b6d78725ef,enrollment,Y,Because very low number of patients were enrolled,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+04d213fd2526,efficacy,N,No clear benefit of GB1275 was observed either as monotherapy or in combination with pembrolizumab.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+04dcd51cdafd,business,N,Sponsor terminated study; no impact on overall benefit risk evaluation of AR101,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+04e8b5f712de,operational,N,Our PI left our institutions as we could not longer continue.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+050c8f969871,other,N,all active subjects rolled into 209FX303/NCT01013480,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0537761ffd14,operational,N,Operational barriers prevent critical specimen analyses from being performed.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+054766a41c29,enrollment,Y,Difficulty in starting recruitment,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0550d718fb82,safety,N,Following an urgent safety measure due to toxicity recruitment has been closed prematurely.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+056346e1f9dc,operational,N,"FDA determination of Fox software as class III medical device, not CDSS.",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+05784933b9ea,enrollment,Y,This study was terminated early due to insufficient recruitment.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+058d5ee29c7b,other,N,Post Market Study terminated early due to the launch and subsequent incorporation of the study into the Terumo Aortic Endovascular Registry (TiGER-001).,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+05b62a5b8941,funding,N,No Further Funding,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+05c33c9c0301,funding,N,SAKK Board decision of 14th November 2020 due to financial reasons.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+05d3e370dca8,business,N,Following the termination of development and commercialization agreement for S-1 with Taiho Pharmaceutical,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+05f3cb160272,operational,N,Study drug not available,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+06093f7c45a6,covid,N,"The recruitment was stopped due to province-wide lockdown secondary to COVID-19. Blood pressure screenings were conducted in community centres and due to province wide lockdown, further screenings could not be continued.",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+061513456c79,unclear,N,Study withdrawn by Investigator,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+063075163247,other,N,All consented subjects were lost to follow up. P.I. stopped due to lack of interest.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0643dc78746f,business,N,Changes in drug development plans,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+064fef4539a0,safety,N,"Sponsor terminated study due to higher incidence of pulmonary toxicity than expected, including death",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+06681638bd27,funding,N,Early termination of study due to changes in funding.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+067ad993132b,enrollment,Y,lack of eligible participants to enrol,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+069d89810b24,business,N,Corporate decision,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+06a97d669a5e,operational,N,Due to nationwide shortage of Aminophylline. Enrolled subjects did not complete study.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+06c0600a0937,operational,N,Principal Investigator is no longer at this site,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+06cfdc1e7d8a,enrollment,Y,poor enrollment and lack of funding,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+07097f23796a,operational,N,This study was closed prematurely due study team travel restrictions.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+07154237a9c4,enrollment,Y,Difficult subject recruitment,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+071acdd2e5c4,operational,N,Doctoral student running the study left for internship and did not finish the study,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0726c56c20e2,enrollment,Y,Low/slow accrual,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0735d5913235,covid,N,COVID19 pandemia,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+073af0001e3e,funding,N,Because there was no funding,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+074f9385aa70,enrollment,Y,Recruitment rate too slow,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+07565d1fdb76,enrollment,Y,Low accrual and loss of funding,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0772a1d58d64,safety,N,Study was stopped early due to a greater than expected incidence of ocular AEs and analysis of the data from the first 4 subjects indicating that the likelihood of permanent remission with this therapy was low.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+077f1bbaf461,operational,N,Changes to study personnel.,gemini-3.8-flash,2026-11-29T17:32:02+00:00
+0785504485b9,enrollment,Y,Poor accrual and change of SOC (FOLFIRINOX in adjuvant setting),gemini-3.8-flash,2026-11-29T17:32:02+00:00
+07a6e81eac7c,safety,N,"There was an unexpected toxicology finding observed in the 39 week monkey study. Dosing was suspended, the study was put on hold and eventually terminated.",gemini-3.8-flash,2026-11-29T17:32:02+00:00
+07b6188ba7fd,business,N,Sponsor has adjusted study development plan and terminated this clinical study.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+07d128290ebe,efficacy,N,Based upon results of interim data analysis,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+07e2803d5b75,covid,N,COVID 19 restrictions,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+07f80728ef0f,operational,N,No new investigational product can be delivered to the site.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0801d9a64de7,funding,N,The study was stopped by insufficient funds,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+08111da97721,other,N,study no longer consistent with current clinical practice,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0826605a5f5b,operational,N,The PI moved to another Institution,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0835c7f8592b,enrollment,Y,Slow Accrual - Only 1 patient enrolled in Phase 1 - Study never went to Phase II,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+083e8cd9003e,enrollment,Y,Terminated due to low enrollment rate.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0847110b5861,enrollment,Y,unable to enroll subjects meeting Eligibility criteria,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+084ecfe22091,business,N,"For business reason unrelated to safety or tolerability,Tonix discontinued this study.",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+08586ec72a7f,operational,N,The PI left the Columbia University Medical Center. Study was not Completed.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+086217d589d3,funding,N,Due to a loss of funding and all activities in the Netherlands being terminated as of June 20th 2024. IP \& assets belong to eNose Holding BV.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0864c97d93ac,enrollment,Y,Due to difficulties in recruitment and academic time constrains we terminated the study after 60 participants instead of 90 as planned.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+08746e455dfe,safety,N,unexpected high grade of mucositis observed,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+087af16a1079,enrollment,Y,"insufficient patient enrollment, insufficient funds for completion",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+088548d67b5e,funding,N,Convenience of Government Funding Sponsor,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+088d5f685afc,other,N,Post-transplant cyclophosphamide and abatacept can be used as standard-of-care approaches to GVHD prevention in the HLA mismatched donor-recipient setting and are simpler to use since study enrollment is not required.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+08a35c79de0e,safety,N,"Safety Issue: The trial was prematurely terminated on Dec 9, 2010, due to safety concerns, specifically new emerging evidence of hepatic injury.",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+08b0e6d33d08,enrollment,Y,"low accrual,loss of funding and results from EU study showing drug ineffective.",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+08c598095854,efficacy,N,Further development of GSK3494245 has been halted based on assessment of clinical data indicating that predicted efficacious doses cannot be achieved in line with dosing requirements outlined in the target product profile for the proposed indication.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+08cef973b16c,efficacy,N,5 patients on tivicay had virological failure,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+08ee7acd94d1,operational,N,Bayer Healthcare is no supplying the study drug,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+090f2012bcd4,safety,N,Toxicity and Lack of Efficacy,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+092375e81b47,other,N,Part B of the study no longer required due to new information on the study drug.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+093042473669,other,N,Evidence of thrombectomy for acute stroke was established,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0943d95aaf25,business,N,termination due to portfolio prioritization,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+095a0fcd90ce,enrollment,Y,Unable to reach the target enrollment of 40 participants with Alzheimer's disease.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+096a48f1ba27,enrollment,Y,Abandoned due to poor recruitment,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+096ff0df2a00,unclear,N,End of inclusions,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+097e9a6bd5f2,business,N,Sponsor Withdrawal,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+099e16ba1934,enrollment,Y,Only 5 subjects could be enrolled. Sample of 25 pat. not be achieved (rare disease).,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+09b6af1e7915,operational,N,Principal Investigator resignation.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+09cb48d8c8be,unclear,N,By recommendation from the Data and safety monitoring board,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+09d66b8036e9,funding,N,"Due to financial constraints, sponsor could not complete the study.",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+09df1b903d3a,business,N,Early termination of the study resulted from organizational and commercial decisions that led to the discontinuation of pralsetinib's global marketing and development in all territories (excluding US and Greater China).,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+09ec0168a0a7,enrollment,Y,Haluted due to slow accrual,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0a00a8c9ab45,enrollment,Y,Difficulty in enrolling participants,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0a065f4b7301,other,N,After interim analysis the study was halted to redesign a pivotal trial.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0a2395761d77,business,N,Per sponsor decision to stop the development of the study device,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0a31681675d4,enrollment,Y,Estimated sample size not achieved due to decline in number of eligible patients and difficulty recruiting and retaining research staff.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0a53e3151211,efficacy,N,Lack of clinical viability,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0a66ada1d553,enrollment,Y,"few eligible patients, dialysate drainage problem, measurement bias : not all currently marketed laboratory instruments are able to dose peritoneal dialysate",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0a8c606eca58,operational,N,The investigators left the institution.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0a9a871eb30a,operational,N,Evotec has indicated that this study was discontinued due to a clinical hold issued by the FDA,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0ab8e81cf9c3,funding,N,Insufficient resources necessary for completion.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0ae0c7d6ff92,enrollment,Y,Difficulty to recruit patient due to lack of eligible patient,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0af5ad4eec03,operational,N,Error in randomization resulted in early study termination.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0b08f0f52a6f,operational,N,Study terminated by Sponsor for administrative reasons prior to completion,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0b199c0cebde,efficacy,N,no difference found between two groups in a preliminary analysis,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0b2d2029ba92,operational,N,Discontinuation of drug supply from Astellas.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0b3b85995a2b,business,N,Resources can be better spent on higher enrolling studies,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0b5d9515e89c,other,N,Study terminated due to reproducibility issues with genomics prediction model,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0b762884e6b7,operational,N,Contract with drug supplier expired and was not renewed.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0b8a76215f7c,operational,N,Investigational products has been suspended from the US market,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0ba1cc038d13,enrollment,Y,Inclusion rate too low. Recruitment of further study centers too costly.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0bb748276034,covid,Y,Participant recruitment was stopped due to corona pandemic.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0bc5877267de,enrollment,Y,Study stopped due to lack of recruitment,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0bd092b8cc30,efficacy,N,Study was terminated early given the Interim Analysis for Part 1 (signal finding) did not meet pre-specified criteria and will not proceed to Part 2. Sponsor will proceed closing the study.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0be6a453a680,enrollment,Y,Enrollment goals not being met,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0c0a852f9f48,efficacy,N,Interim analysis results showed that ixabepilone did not improve survival compared with control chemotherapies.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0c111a25bf31,other,Y,"Standard of care evolved during the timeframe of the study and had critical impact on recruitment.
+
+Early termination was not based on safety reasons but due to the reasons mentoined above.
+
+The ongoing patients were completed.",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0c18923d093c,covid,Y,Study enrollment was halted due to pandemic-related slow accrual,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0c2c84c44fec,enrollment,Y,Study terminated due to too slow enrollment,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0c4ebb7e09c1,other,N,The study was terminated prematurely after three influenza seasons.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0c62272a1467,operational,N,Early termination due to change in recruitment site and search team members,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0c77df722cd3,operational,Y,Contractual/Funding/Accrual,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0c7cb5969dce,operational,N,IRB request IRB request,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0c94b3c1ef2e,business,N,Change in business priorities.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0ca110805908,enrollment,Y,The study protocol was changed because of too few eligible participants. A registration with revised protocol can be found by ClinicalTrials.gov ID NCT03681054.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0cb502b0fa3c,business,N,Company merger resulted in business decision to terminate the study.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0cb94a6ae7f5,enrollment,Y,Study terminated early due to low enrollment. No data collected.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0cd880b76db9,covid,N,This study terminated early due to the ongoing covid-19 pandemic making it unsafe to recruit participants for in-person visits. Participants are living with HIV who are antiretroviral therapy-naive and are at high risk of COVID-19 complications.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0ce97ef345a3,enrollment,Y,"Slow accrual of patients, lack of financial resources",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0d210af3eafc,enrollment,Y,Unable to recruit adequate number of patients,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0d3317d545c6,operational,N,The tracker application has been withdrawn by developer and no other suitable tracker application has been identified to replace it.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0d3b886240a1,enrollment,Y,Only 1 patient recruited and deemed ineligible.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0d5edf93be22,unclear,N,Terminated by mutual agreement between the site and sponsor,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0d7ebc150655,unclear,N,Consensus RAFT-LVendo Steering Committee to terminate.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0d8aa29966f5,other,N,Testing of combination no longer relevant,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0d909e268ca8,funding,N,Funding was rescinded,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0da4eea3048d,enrollment,Y,Slow enrollment with low accrual,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0db9354273d9,funding,N,Study stopped due to funding limitations,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0dd9734e06ed,enrollment,Y,Unable to complete enrollment due to newly approved treatment options.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0dfa12deca89,unclear,N,Unexpected events,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0e0bb8b276af,business,N,The study is terminated prematurely as the sponsor decided to discontinue program with Tecemotide in NSCLC.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0e1a3942c29d,efficacy,N,The study was stopped due to inadequate efficacy after 13 patients were evaluated.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0e2a5e7b9a90,enrollment,Y,no more patients corresponding to the criteriae,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0e30878d40f5,efficacy,N,"Reached scientific goals, further recruitment would not further advance the findings of study.",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0e3e0e8a7555,enrollment,Y,Recruiting Issue,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0e4da519e316,operational,N,Death of Principal Investigator,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0e62d96d6f17,safety,N,The World Health Organization (WHO) paused Hydrochloroquinone from its Solidarity Trial in order to conduct a safety data review by the Data Safety Monitoring Board of the WHO to evaluate HCQ in its clinical trials.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0e77a340cb38,enrollment,Y,Study was terminated due to the difficulty in identifying suitable participants.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0e85f77e9905,safety,N,(Expected) side effects,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0ea17a2547f3,other,N,The experimental design was not sufficient to answer the proposed questions. A new study design is now being considered.,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0eaf95ca7d4b,enrollment,Y,The study was terminated due to recruitment challenges,gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0ec5e914f3a1,safety,N,3 unexpected Serious Adverse Events (veno-occlusive disease (VOD)),gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0eccb3c8ac07,safety,N,"SARS-CoV-2 has been detected in fecal material. Although FMT is screened for SARS-CoV-2, the team decided to end the study to minimize risk to participants.",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0ee35051825d,enrollment,Y,"slow enrollment , interim analysis conducted.",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0ef59a1f9e6a,efficacy,N,"Prematurely stopped, as no beneficial effect was evident for bilateral stimulation after interim analysis of the first 20 patients.",gemini-3.8-flash,2026-11-29T19:19:01+00:00
+0f08802da7a8,enrollment,Y,"Difficulty in recruiting, many patients with exclusion criteria",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0f16069dd421,business,N,Corporate policy adjustments,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0f1bb56a0edf,enrollment,Y,Terminated \[Study would not complete enrollment target until 2026 with results available in 2027. The information will not be useful at that time.\],gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0f3505ca9d35,efficacy,N,Has not shown its expected therapeutic potential for the enrolled patients in this trial,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0f4aa88cbb55,other,N,Modifications are being made to protocol,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0f52233e7a02,operational,N,Lack of resources to perform the study,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0f62787bf1e9,enrollment,Y,Reluctance of patients and physicians in this transfusion study setting. Blood products have expired. New variants have appeared since the plasma collection period. Some recent publications question the effectiveness of transfusion.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0f776300ffa9,funding,N,"End of the Funding period, no further funding to complete the trial could be saved",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0f93075a8a33,funding,N,The funding period for the study has ended.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0fd48aaee6c9,efficacy,N,Study was terminated early due to futility.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0fdad82871bb,business,N,Sponsor decision for business purposes,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0febeaede6f4,enrollment,Y,Accrual rate remaining too low,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+0ffdfd3a30de,covid,Y,Inability to recruit due to COVID situation and protocols,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+10212de8045c,covid,Y,"Due to recruitment delays in the Covid-19 pandemic, alongside the need to submit the doctoral thesis this study was conducted for in a limited time frame, recruitment was halted prematurely (note that our recruitment aim was up to 13 participants).",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+102f83cc30a3,safety,N,"The risk-benefit ratio for patients has changed since we initiated the study, and that the study in its current form cannot be justified",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+10469ab13e20,other,N,The study is being reformatted and will have a different protocol for the relaunch.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+106e834ff31d,operational,N,Limited staff availability,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1084414ae000,operational,N,"The aims represented in this study are also included in another, larger study of at-home COPD care. There was insufficient research team support to complete both protocols and the work would have been duplicative. Thus, we have terminated this study.",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+109712655d88,enrollment,Y,Recruitment was not as expected.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+10ab3988d7ab,enrollment,Y,Patient recruitment insufficient,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+10d5dc15681a,efficacy,N,Prematurely halted after interim data analysis,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+10ef33345328,safety,N,"Based on tolerability findings at the low dose level thus far, continuation of dosing or even dose escalation is not possible.",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+10fd229c9f4b,efficacy,N,After review of data which showed low likelihood of efficacy in these patients Novartis decided to terminate the trial early. Termination was not safety related,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+110632aca909,operational,N,Device problem and pandemic restrictions,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+11119f5f9c9f,unclear,N,others,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+111e4ae2502d,operational,N,Departure of study surgeon investigator.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+11233aa6732c,unclear,N,Following discussion with the Cancer Center the PI elected to terminate the study.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+113ca77eccab,operational,N,required documentation too onerous,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+114cabd0a598,enrollment,Y,Low enrollment,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+11618423d794,operational,N,Novartis discontinued the development of imatinib in PAH due to requirement of regulatory authorities for additional data to secure marketing approval in PAH.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+11769cd3b2d4,enrollment,Y,"The study was prematurely terminated due to recruitment challenges, insufficient enrollment, operational constraints, and the inability to generate a sufficiently robust dataset to address the study objectives",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+118a68237dd1,efficacy,N,"The topline results of the 52-week double-blind placebo-controlled period were analyzed. The study did not meet the primary or secondary endpoints. Based on these results, the decision was made to halt the long-term follow-up period of the study",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+11ad0de29726,efficacy,N,Primary endpoint not reached.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+11c90fe31863,efficacy,N,"In December 2023, Novartis decided to terminate the sabatolimab clinical development program early after Phase II (MDS1) and Phase III (MDS2) studies failed to meet their primary objectives. The termination was not due to safety concerns.",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+11d413e37213,enrollment,Y,Not participants inclusion,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+11e2eaa33ad0,operational,N,Unanticipated delays due to sterilization/stabilization testing of GLP-1.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+11fa4afbfa9c,efficacy,N,The top-line results from the Part 1 did not meet the pre-specified primary endpoint nor the key secondary endpoints. The decision to discontinue study 215MS202 Part 2 was not based on safety concerns.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+120c3e638ff4,enrollment,Y,Only 2 patients screened but none of them were enrolled.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+122d1d58e7c7,enrollment,Y,It was decided to discontinue the study due to insufficient recruitment,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+123966892f4c,enrollment,Y,It was difficult to secure enrollment of the targeted number of subjects.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+12561b9e0f5a,unclear,N,Study concluded prematurly,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+127ba790d827,operational,N,Trial is no longer enrolling due to priority of other non-pharmacologic PTSD trials.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+128f53c60461,business,N,Study 63623872FLZ1014 was terminated early based on a strategic business decision by Janssen to end the clinical development program of JNJ-63623872.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+12adae47e33e,business,N,Termination due to acquisition of PEAK Surgical by Medtronic,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+12f46186d835,operational,N,Material issues. Re-start in assessment,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+130a7ecdd59b,covid,N,Distancing and movement restrictions of the COVID-19 emergency response made continuation of clinic-based and field entomological trial activities infeasible,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+132e8b92f641,business,N,Study terminated due to business realignment,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1358b8cdbdcd,enrollment,Y,Initial main phase completed but recruitment rate was too slow to continue.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+135e267bdc0e,enrollment,Y,Recruitment too slow; study completion not possible within frame,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+13773c9d4d26,efficacy,N,Study terminated on 15DEC2016 due to study A8241021 showing no significant difference on primary endpoint between PF-02545920 \& placebo. No safety concerns.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1395d8e84622,enrollment,Y,early termination due to difficult collection of patients,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+13a3545dcb4d,operational,N,Cooperation stooped with PI,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+13b2faa8ce17,safety,N,"Risk/benefit ratio did not indicate further study would be useful, or fair to future subjects.",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+13c8a7ce6121,covid,Y,Enrollment was paused due to COVID-19 restrictions related to recruitment and will not resume.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+13d9a8a4234f,other,N,Continuation of the trial cannot serve a scientific purpose,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+13ebeed3769f,safety,N,"Extreme toxicity, met toxicity stopping rules",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+13f920fe50f4,safety,N,due to mycotoxin potential contamination of one lot of study drug,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+140e7351379d,unclear,N,Canceled,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+14157c2a5a8b,enrollment,Y,"Recruitment to slow, most patients to well for treatment",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1433fc8d6954,safety,N,Repros stopped study due to safety and FDA placed study on hold,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+14367e525f96,enrollment,Y,Failure to meet recruitment target during the recruitment period,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+14487bb42a7e,enrollment,Y,Closed due to poor accrual,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+14577b3ba166,funding,N,This study was suspended because there is no more funds to complete the study.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1476dfe8fee5,funding,N,Funder Decision,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+14987f583ebf,business,N,HLT Business Decision,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+14b94723f6df,operational,N,Lack of support staff,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+14bee5fd0c20,efficacy,N,Unfavorable results,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+14d2db229e79,funding,N,short of funding support.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+14ef4ccf9de5,efficacy,N,"After an Interims analysis the Data Safety Monitoring board recommended this because no significant difference between the two arms was seen and was not expected with an reasonable recruitment of patients.
+
+No interruptions of the trial were made.",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+15196db200c9,operational,N,Study period is over and recruitment was stopped due to time constraints.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+152992ad6a8a,enrollment,Y,"Due to non-recruitment, the study is being halted. There are no major safety or tolerability concerns in the study conducted so far.",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+15404e76a59d,operational,N,Study drug supply expired. No replacement manufactured. Sponsor did not want to continue study.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+154f242dca4e,business,N,Business decision outlined by the corporation.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1578265eb115,enrollment,Y,Unable to recruit patients meeting the inclusion criteria,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+15ad7218b731,covid,N,sponsor decision COVID,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+15befeedd38e,efficacy,N,"Two step study, step two was not feasible based on results from phase one.",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+15ca0d372c44,efficacy,N,Pre-determined stopping point met with signficant difference between intervention and control groups.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+15cea61982bf,enrollment,Y,Difficulties in recruitment due to a change in the nature of practice.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+15ebb5fbc878,safety,N,kerasys had more erosions than tutoplast,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+15ff2d169f84,safety,N,The study was terminated during dose escalation after a determination was made that the risk:benefit ratio no longer favored continued evaluation.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+161d9b15fd0e,operational,N,PI left the university,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1625f37f4c41,enrollment,Y,"* Challenges experienced in recruitment.
+* Shifts in the sponsor's priorities and organizational structure resulting from its integration into a larger corporate group.",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+163f33de7d3f,enrollment,Y,All enrolled participants completed the study protocol but the study was terminated prior to the goal number of participants due to low recruitment,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+165f7113a0ce,safety,N,Stopped by monitoring committee recommendation due to adverse events,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1692e757d0c2,enrollment,Y,Due to a low inclusion rate,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+16a3d43a8d2c,safety,N,Sponsor review of initial results demonstrates a non-favourable risk benefit,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+16a6929bb713,safety,N,Mycotoxin potential contamination of one lot of study drug,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+16b2d90718ca,operational,N,Investigator leaving institution,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+16bf1141a291,unclear,N,Inclusions was stopped at 30 patients. Investigators did not wish to extend inclusions.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+16c664a1f1c3,unclear,N,recommandation of the Data Safety monitoring Board,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+16ce9274bca3,enrollment,Y,Slow enrollment and high number of screen failures,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+16d91bd8c2ef,enrollment,Y,Due to Negative feasibility assessment of recruiting the planned number of subjects within the study timelines,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+16efd6185883,efficacy,N,"Recommendation by DSMB, which felt that sufficient data had been obtained",gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1700b3b2d273,safety,N,Terminated due to safety findings,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1710a5c25ead,operational,N,Technical problem with device in study,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+172bf9001eb4,other,N,Main reason: negative echo in the literature after the first publications.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+17347676f610,enrollment,Y,Persistent low enrollment made study continuation no longer feasible,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+174e987323a4,enrollment,Y,The research project was terminated due to lower than projected patient recruitment within the period of time allowed for the study.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+1766479bd792,efficacy,N,the number of participants included is expected before the planned end date,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+17752607013b,efficacy,N,There was no clear benefit but numerous side effects.,gemini-3.8-flash,2026-11-29T19:19:47+00:00
+177b2c2ec6f6,enrollment,Y,Study sponsor closed trial due to slow enrollment.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1783bcfd4614,operational,N,Loss of team members.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+17a4dc448e72,safety,N,Study terminated due to a safety event which rendered the risk-benefit profile in NASH to no longer be adequately favorable,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+17ad9e2aa26f,operational,N,staffing issues and COVID,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+17c8023c4454,business,N,Merck has decided to not pursue phase 3 development of ceralifimod (ONO-4641). The decision was not related to any safety and efficacy findings,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+17d712cf26e3,other,N,Due to the company's intent to conduct a new study under a different protocol with the smART+ System which is a more advanced version of the smART System.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+17ec1e54e1f0,business,N,"The study was terminated early for business reasons, and not due to concerns regarding safety or lack of efficacy.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+180b611f742d,enrollment,Y,Recruitment challenges and lack of intervention engagement by participants.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1811cd1e682b,enrollment,Y,"hard to recruite, no funding",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+182cd28d7154,enrollment,Y,"In the post-market environment, the RCT design did not allow achievement of enrollment goals",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1851a169c222,efficacy,N,Primary Endpoint not met in follow-up study (InVivo-100-105),gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1865f1ca2342,operational,N,Sponsor decision based on premature unblinding of treatment allocations necessitated by program-wide review,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+187ba273edbd,safety,N,1 patient died of uncertain cause but possibly related to drug.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+187f05014e97,operational,N,Drugs unavailable,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+188bf8ebd86b,operational,N,PI moved to a different institution.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+18a72fdc8266,enrollment,Y,Accrual not met,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+18b7819a839d,enrollment,Y,This study was stopped because of lack of posterior only major spine surgeries.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+18c52774b860,enrollment,Y,difficulties recruiting this population for study population,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+18d71fd50c6b,enrollment,Y,"In consideration of the progress now and the expected enrollment in the next few years,the NDA will not be acquired before the patent went out.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+18f1c63878f2,enrollment,Y,insufficent enrollment,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+19150ff7adf3,operational,N,Provider of drug decided to discontinue study.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+192cdc4882bf,enrollment,Y,It was difficult to recruit patients to get the appropriate sample size.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+19365f68a883,enrollment,Y,Enrollment was significantly under target.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+194b89757caf,operational,N,"PI left, study to be re-open with new PI, no planned data analysis",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+195d9e470d48,enrollment,Y,Delayed recruitment mainly due to a screening to inclusion rate much lower than expected. Due to the delayed recruitment IMP reached the end of its shelf life.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+197595f4e2f7,enrollment,Y,no enough participant can be enrolled,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+19946a20f5df,enrollment,Y,Due to small number of participants entering randomization. Not a safety issue.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1999e2222275,business,N,Pfizer has made an internal business decision to not continue further development of PF-07265807. This decision was not due to major safety concerns or requests from any regulatory authorities.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+19a6deb4b7cf,enrollment,Y,Enrollment difficulties due to changes in control arm conventions,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+19b37354bec9,efficacy,N,Primary objective not obtained after interim analysis,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+19c0a5827729,enrollment,Y,Study stopped due to inadequate enrollment.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+19f2a48c1d85,efficacy,N,Lack of primary outcome efficacy.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+19fe0133b863,enrollment,Y,The trial was terminated as the participant withdrew from the trial.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1a12ebc67645,enrollment,Y,Difficulty to recruit patients and as high dose infliximab for severe UC is now the rule rather than the exception,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1a27e028a8ac,enrollment,Y,Failed to enroll patients. There is no data or results for this study.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1a4443e6c562,operational,N,Protocol compliance and inability to support proper performance,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1a63031a3a7f,enrollment,Y,Due to recruitment difficulties the trial was stopped after an interim analysis at 30 patients.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1a7726b07dfb,enrollment,Y,"Only two subjects have been recruited from start of the study. We decided to start the study in this topic, after revising the study protocol.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1a81ae414101,enrollment,Y,Sustained low inclusion rates.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1a8c4c3b1f5a,business,N,Study enrollment was terminated due to a corporate strategic decision unrelated to patient safety.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1aad23f8171b,operational,N,"PI left study institution, declined to continue study at new institution",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1ac6b458793f,operational,N,"The pharmaceutical company (BMS) would no longer provide nivolumab for the study, so the study was terminated early.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1aeb21da3bf4,enrollment,Y,Poor recruitment,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1b0069de52f3,other,N,Subjects were all in Long-Term Follow Up and were transferred to the ongoing EB-002 study,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1b25cf72691d,enrollment,Y,"Enrollment delays, business re-allocation of resources",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1b2d98abe368,funding,N,Terminated due to funding difficulties,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1b39df077ba9,covid,N,COVID-19 quarantines disrupted study and funding ended.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1b5ac4fdfd0a,enrollment,Y,Study closed due to substantial decrease in the desired patient population.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1b754dadbfdc,funding,N,lost funding; Shriner Burn Hosp has revoked access to study records. No updates or results can be submitted,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1b8229f0bb07,operational,N,Pharmaceutical company no longer manufacturing investigational product.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1ba05e7cd6e0,enrollment,Y,Study halted due to low enrollment,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1bbdfae282dd,enrollment,Y,Unable to recruit and change in funding status.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1bcdfa8ff957,enrollment,Y,Low level of returning participants year by year.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1be0aa9afd6e,other,N,"Loss of equipoise among enrolling clinicians, as well as emergence of external literature showing safety of nasogastric tube (NGT) feeds.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1bfe4acc6cd7,enrollment,Y,living donor kidney program terminated due to slow pace of phase 3 study enrollment,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1c028848b5c3,operational,N,Due to lack of resources (insufficient personnel) and due to technical problems with measurement of primary and secondary outcomes.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1c141b28cd54,enrollment,Y,Very slow recruitment (only one patient was recruited),gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1c3a1432132b,operational,N,The sensitivity and specificity were not able to be assessed in this study due to the poor image quality.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1c58d5db0ced,enrollment,Y,Enrollment too slow.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1c6a350fa05f,enrollment,Y,Low enrollment due to difficult eligibility criteria and participant prep logistics,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1c757ecabd3e,efficacy,N,Imbalance in the efficacy and safety endpoints between treatment arms in favor of comparator,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1c82a374234f,operational,N,IRB withheld the data due to inadequate supporting documentation,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1c972ce893ad,efficacy,N,"There is no PR/CR observed in the first stage, so study stopped without proceeding to the stage 2 of efficacy stage.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1cabdb4c170f,enrollment,Y,This study was closed earlier than planned because targeted participant recruitment is not smooth.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1cb6c2fa0d8b,other,N,Results from other RCT made randomization unethical.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1cd17fb7eb90,enrollment,Y,Study closed due to lack of enrollment; challenging patient population.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1cf4d3c35de2,business,N,"Following regulatory consultation, the Sponsor has decided to terminate the study and analyze the current dataset. The decision to terminate was solely based on a business decision, not due to safety concerns.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1d0a11d81e67,other,N,Study was terminated as Eisai agreed to voluntarily withdraw Belviq XR from US market.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1d196ae0ba2f,other,N,The study is terminated due to major protocol revisions. A new study in CLL patients is planned.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1d30869f2ef5,business,N,"(Non-safety reason, business objectives have changed)",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1d3da73bffee,enrollment,Y,Researcher stopped study due to slow accrual rate,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1d4a383a2256,funding,N,"Following Yale University resuming in-person research activities, the investigators no longer had dedicated funding for the study and were unable to secure additional funding to meet the research goals.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1d6abf4c37fe,operational,N,PI Ryan D Stevenson left Organization (Genesys) prior to Ascension acquiring record; no evidence of completion,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1d7c5c838f1f,funding,N,Due to financial reasons,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1d8a5651b27e,covid,Y,Due to COVID pandemia enrolment was stopped on 20March2020,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1da6af3f3ad9,enrollment,Y,The study was prematurely terminated due to recruitment issues,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1db4e65d7d84,operational,N,temporary hold in May 2010 due to an emerging PK profile that could not be aligned to the known pharmaceutical properties of the IMP (AZD6553).,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1dcfb69d0a6f,operational,N,The study was halted prematurely as the PI was no longer an employee of UMass Medical School.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1de97c7afe3a,enrollment,Y,"Enrollment of eligible subjects, delays due to the COVID-19 Virus, and lack of funding",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1dfd2d3450d6,enrollment,Y,Slow recruitment of target subjects and difficulty registering subjects,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1e0e2b2afa0e,enrollment,Y,Terminated due to recruitment challenges.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1e3a00756eab,business,N,"This is phase I/II study, phase I study completed, phase II study started and enrolled 1 patient. Company strategy consideration to terminated phase 2 study finally.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1e46c286e5bc,other,N,Due to the clear advantage of carotid endarterectomy,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1e5a416aaf10,enrollment,Y,under enrollment,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1e649dc6fc9c,unclear,N,Enrolling of participants has halted and the results are being gathered,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1e7347be62f8,business,N,Sponsor Desicion,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1e8eaac30a6b,enrollment,Y,Study was closed prematurely due to low enrollment numbers.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1e98f763d2e5,efficacy,N,due to poor response,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1ea9f60eff73,enrollment,Y,Recruitment was prematurely stopped due to difficulty of recruitment encountered by the experimental centers,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1eb30bef0d29,enrollment,Y,We were not able to recruit participants.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1ec50a778f52,enrollment,Y,"Slow progress despite recruitment boosting efforts e.g., expert advice obtained from leading study center Investigators; decision thus made to terminate.",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1ecf3a0d0942,safety,N,Sponsor decision based on adverse events limiting administration of higher doses required to achieve myeoblative conditioning necessary in this population,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1ee5662fc4a1,enrollment,Y,Slower pace of enrollments,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1f0703e6a3e4,enrollment,Y,Insufficient enrollment of eligible patients,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1f1a0cdefc11,operational,N,"Change in staffing structure, no longer fit original study design",gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1f39ac7ba6c6,other,N,Continued development of technology,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1f5da5e9ada3,other,N,The study was terminated because of the availability of alternate therapies for primary biliary cholangitis (PBC).,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1f608c98c7e6,enrollment,Y,Because there have been significant enrollment struggles which has been exacerbated by the COVID impact. This has caused an undue delay to the study timelines and its enrollment goals beyond the business needs.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1f6a7c72784a,enrollment,Y,Poor accrual and limited target patient population for future accrual. Did not complete the Phase 1 portion of the trial.,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1f864105d575,funding,N,Budget for the study was withdrawn and discontinued,gemini-3.8-flash,2026-11-29T19:26:11+00:00
+1f9284b108ff,efficacy,N,Trial discontinued based on the results of an interim futility analysis.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+1f9f493953c0,unclear,N,Minimally invasive surgical methods have ceased enrollment,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+1faebe97cb6b,safety,N,Male subjects were terminated due to an imbalance in prostate cancer events,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+1fb17fb6a79e,business,N,Study terminated by sponsor,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+1fc5628c8b41,enrollment,Y,Inability to recruit further study participants,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+1fcf190abf9b,enrollment,Y,"After extensive efforts to improve recruitment, it is deemed not feasible to enroll the requisite number of subjects to generate data needed to meet the study objectives. EMA Paediatric Committee agreed with the Sponsor to terminate this study.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+1fdec2802c51,efficacy,N,No expected efficacy was observed in subsequent extended phase.The company decided to initiatively terminate the development of IMM01 as monotherapy and fully promote clinical development of combination therapy.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+1fee83f33a49,business,N,Strategic business decision was made to terminate the program. There were no safety concerns.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+1ffb560cc096,safety,N,The risk-benefit assessment was not as expected.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+201ea699e246,efficacy,N,Futility and limited feasibility,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+203aeb083fa8,efficacy,N,Interim analysis did not show sufficient immunogenicity of IMP compared to placebo,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2044e164dc09,enrollment,Y,feasibility of population needed to complete study,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2083c1b1b4af,enrollment,Y,"Number of kidney donors decreased, not able to enroll subjects at this time",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+209c603daf6c,safety,N,During the study two patients have experienced serious liver events related to AKN-028. The risk-benefit balance was judged to be negative.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+20c30dbb9b0b,enrollment,Y,Due to poor enrollment rate,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+20d4eef7df54,enrollment,Y,Low recruitment,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+20e1ca6448d9,covid,N,Discontinuing the study because of COVID-19,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+20ee6314f8a4,unclear,N,NIH decision,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+20fe99223f08,operational,N,change in study staffing,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+21085113e498,enrollment,Y,Low Accural Rate,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+21104c039a2c,operational,N,human ressources,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+21301a3c68c0,operational,N,Replacement of the General Electric Healthcare DISCOVERY 750 HD CT scanner (the project's experimental device) in the medical imaging department with a new CT scanner,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+214226f28bf1,covid,N,Study initially suspended due to COVID-19 Pandemic- treatment stopped - never reopened to recruitment..,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2147adcd569a,business,N,"The study was terminated early due to Sponsor decision, the decision to terminate was not based on any safety concerns.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2162feecfc1b,enrollment,Y,"Due to trial's eligibility criteria and the low census of hospitalized COVID-19 patients meeting eligibility criteria, the Sponsor will be unable to enroll a meaningful number of patients in this single-center trial in a reasonable time frame.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+218095cfee01,safety,N,Severe side effects \& lack of target engagement,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+21a84b207b89,efficacy,N,Futility analysis at midpoint analysis,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+21c42461d116,business,N,Trial discontinued on 04Apr2016 as a strategic business decision not to pursue the indication. Decision to terminate not due to safety or efficacy concerns.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+21d272129d80,covid,N,COVID 19 resulted in cancellation of all elective surgery therefore we need to terminate the trial with 95 participants.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+21f031d73c90,enrollment,Y,Poor recruitment due to rare targeted population,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2203d343c6ab,enrollment,Y,sample size recruited is not enough,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+221d889abe50,enrollment,Y,"Due to slow enrollment and lack of response observed during the enrollment period, the Sponsor decided to close study enrollment early on 28 January 2015",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+222470a2ca15,unclear,N,Decided not to proceed,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2246085789e7,other,N,"The field has changed, and we have decided to develop a PrEP program.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2249fc45febe,enrollment,Y,Data safety monitoring board recommended due to low recruitment yield.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+227f439ae728,enrollment,Y,Unable to recruit patients in a timely fashion and unable to recruit sufficient patients,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+22a435b07a1e,enrollment,Y,It has been impossible to achieve the number of patients defined by protocol,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+22b0e0946ffc,safety,N,FDA placed a clinical hold on the Pediatric Program requiring retigabine discontinuation in subjects; early termination allows for timely reporting of results.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+22c40420f498,operational,N,The Principal Investigator is leaving Johns Hopkins.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+22daf7ae45f5,enrollment,Y,"Low interest in study, slow recruitment",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+22fd087ac651,enrollment,Y,The sponsor has decided to prematurely terminate the study due to the challenges encountered in recruiting adolescent participants. This decision was made without any safety concerns.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2309f249a266,efficacy,N,the interim results suggest that it is unlikely that the primary objective will be achieved at the final analysis,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2317f505c05d,funding,N,The study was suspended early due to a corporate financial decision. A final SAP was written to specify the impact on final outcome measurements.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+231dc3870154,enrollment,Y,Inability to accrue due to changing treatment landscape (PD-1 approvals),gemini-3.8-flash,2026-11-29T19:28:40+00:00
+23365d436050,enrollment,Y,Recruitment decline and research question getting outdated,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+23405c4951fd,enrollment,Y,Early termination due to the protocol lack of progress in improving accrual rate,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2355442f6448,safety,N,High incidence of severe radiation pneumonia,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+236e4366fb5a,funding,N,Limitation in financial resources.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+23763fb5a183,operational,N,The team decided to close this study since we are not recruiting and collecting any data.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+238734e94aa0,operational,N,Sponsor making changes to manufacturing of vaginal ring.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+239692b2dd6f,covid,N,Cancelled due to COVID-19,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+23a37214f27c,safety,N,Study was put on clinical hold on 30 Jan 2013 following a subject fatality. Study was never restarted and was closed.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+23b208724af6,safety,N,"The interim analysis requested by the EDSMC shows higher mortality for the CPFA group compared to the controls, particularly in the first days of treatment.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+23c63f32ea7f,operational,N,Device was modified and no longer available to investigator,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+23cf2ef00200,enrollment,Y,Enrollment taking longer than expected.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+23e1395d3aae,safety,N,"After reports of turbidity in urine in 4 of 8 volunteers in the 4th cohort, the study was halted temporarily.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+23ef7bfe7121,efficacy,N,Due to lack of clinical benefit in the 17 subjects enrolled in the trial to date,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+240aca5cac5f,business,N,Edwards acquired CardiAQ and opted to terminate this study. 2 patients were enrolled and follow-up is complete. No further enrollment or follow-up will occur.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+24245de482e8,enrollment,Y,\<75% participant accrual,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+243933f79ac2,business,N,Clinical program was discontinued by Novartis,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2449a599ed1e,operational,N,Principal Investigator left institution and not enough resources to support at MTF,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+244f272a63f9,business,N,"There is no regulatory or otherwise commitment to continue to follow up to the 10-year time point. The study data had met the primary objectives. After a business review, Smith+Nephew had decided to terminate the study prematurely.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+246e5ee03a13,operational,N,Insufficient study staff,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2482c372eb6d,business,N,Early termination is a sponsor decision. No new safety signal or serious adverse event has been observed.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+24a3ae87f785,efficacy,N,"Clinical benefit was noted in the earlier portion of the trial; hence, participants were not enrolled in 2 expansion cohorts and the study was terminated early.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+24c098db6dfa,business,N,Company's business decision,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+24c6d0c742c6,covid,N,Only 4 participants completed due to COVID-19 and the many lockdowns. We received a NIH R21 to complete a larger version of this trial and are working on launching this larger trial and submitting it to ClinicalTrials.gov.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+24d30887f8d8,operational,Y,"Shortages of study drug, difficulty enrolling patients",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+24e85c389429,enrollment,Y,Inadequate accrual,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+24ef60fcdb25,operational,N,Lack of Drug Supply,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+250b0b01e06e,enrollment,Y,Unsatisfactory patient accrual,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2519a44bb225,operational,N,The Coherence Therapy intervention could not be delivered in a reliable and valid way for a variety of reasons.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+252c04d6c54e,enrollment,Y,"Subject withdrawals after temporal suspension of the trial (for personal, logistic reasons). At time of reinitiation the number of enrolled subjects did not meet the predefined threshold for continuation of the trial.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+253c49a03a40,operational,N,Resource issue,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2557ce26240d,business,N,Business considerations,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2564d5087125,enrollment,Y,Internal competitive study that is open,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+25825ebe30e1,enrollment,Y,very slow patient recruitment and concerns about the actuality of the study design,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+25a28905bdf1,unclear,N,"After the second surgery, enrollment was stopped for reasons unrelated to the study design or test article.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+25ae876d3679,funding,N,Lost funding,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+25b59dabe0c9,operational,N,"Trial initiated, but data collection was inadequate. Analysis was terminated.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+25cc65eca9b5,other,N,"Malaria prev. fell in the study area, so we cannot evaluate the primary endpoint",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+25d0d0c23cf3,efficacy,N,Study data do not support development in AML.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+25e101c7379a,enrollment,Y,Small number of subjects,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+25fd34b611bd,efficacy,N,the results of the interim analysis are clear with a significant advantage in terms of PFS in favor of the control arm (Vinblastine alone) over the investigational arm (Vinblastine + Nilotinib).,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2618974ce68b,business,N,Terminated \[NCI decided to terminate ABTC Consortium due to NCI moving in different direction for Brain Cancer\],gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2621c1b46aea,efficacy,N,"An independent assessment concluded the trial was not likely to meet the primary endpoint upon completion and therefore, trial stopped for futility",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+262c3a64790a,operational,N,Results were not accurate; despite multiple efforts to troubleshoot.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+263ab6a7cb86,operational,N,The surgical procedures described in the study are performed outside the Institute,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+26454faa1044,enrollment,Y,No need to complete the overall survival (OS) follow-up as the sample size was too small to interpret OS.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+26563e602870,safety,N,"On 25April2014, study was terminated before any dosing due to an AE of safety concern that occurred in protocol B1731003 with the same drug.",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2665f4b5cda4,operational,N,Study drug expired,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+2691bd9100a3,enrollment,Y,Issues with recruitment and enrollment made the trial impossible or highly impracticable. Termination of this trial was not due to safety reasons.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+26b05192a5dd,covid,Y,Recruitment slow due to COVID-19,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+26b964f9fa11,unclear,N,Study halted prematurely and will not resume. Subjects were seen until February 2017,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+26d2aaec4306,other,N,Recruitment stopped at the end of the recruitment timeframe,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+26fd5c8ee18a,operational,N,There were a number of bugs in the game that meant the participants were not getting the intended intervention.,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+27061fdaba3c,funding,N,Time and funding constraints,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+27125f58063d,operational,N,"5 years follow up completed in October 2018, long-term follow up terminated because of low data return",gemini-3.8-flash,2026-11-29T19:28:40+00:00
+27275661a960,enrollment,Y,Lack of participants in available recruitment area,gemini-3.8-flash,2026-11-29T19:28:40+00:00
+273b23990ffa,business,N,Program discontinued for business reasons (not safety).,gemini-3.8-flash,2026-11-29T19:28:40+00:00
