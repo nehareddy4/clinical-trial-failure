@@ -61,6 +61,7 @@ class LLM:
                 "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}]}
         if self.json_mode:
             body["response_format"] = {"type": "json_object"}
+        busy = 0
         for attempt in range(attempts):
             wait = self.interval - (time.monotonic() - self.last)
             if wait > 0:
@@ -70,7 +71,7 @@ class LLM:
                 f"{self.base}/chat/completions", data=json.dumps(body).encode(),
                 headers={"Content-Type": "application/json", "Authorization": f"Bearer {self.key}"})
             try:
-                with urllib.request.urlopen(req, timeout=180) as r:
+                with urllib.request.urlopen(req, timeout=600) as r:
                     return json.load(r)["choices"][0]["message"]["content"]
             except urllib.error.HTTPError as e:
                 error = e.read().decode(errors="replace")
@@ -82,6 +83,11 @@ class LLM:
                     self.json_mode = False  # provider has no JSON mode
                     body.pop("response_format")
                     continue
+                if e.code == 503:
+                    busy += 1
+                    if busy >= 3:
+                        raise SystemExit("The model is busy (3 'high demand' errors on this batch). Finished batches "
+                                         "are saved; run the same command again later.")
                 if e.code in (429, 500, 502, 503, 504):
                     retry = e.headers.get("Retry-After")
                     delay = float(retry) if retry and retry.replace(".", "").isdigit() else 10 * 2 ** attempt
