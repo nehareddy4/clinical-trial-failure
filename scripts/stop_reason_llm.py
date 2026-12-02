@@ -1,7 +1,9 @@
-"""Label why_stopped texts with an LLM through an OpenAI-compatible API (e.g. Groq, Gemini, Ollama).
+"""Label why_stopped texts with an LLM through an OpenAI-compatible API (e.g. Groq, Gemini, Ollama)
+or the Anthropic API (any LLM_MODEL starting with "claude").
 
 The prompt is the llm-guide section of docs/stop_reason_labeling_guide.md.
-Set LLM_BASE_URL, LLM_API_KEY and LLM_MODEL in .env (see .env.example).
+Set LLM_BASE_URL, LLM_API_KEY and LLM_MODEL in .env (see .env.example). Claude models use
+ANTHROPIC_API_KEY instead and ignore LLM_BASE_URL and LLM_API_KEY.
 
 Run:
   .venv/bin/python scripts/stop_reason_llm.py sample           # the 500 sampled texts
@@ -44,6 +46,20 @@ SYSTEM = (
     f"Allowed primary_reason codes: {', '.join(CATEGORIES)}."
 )
 
+# Claude only: the API guarantees a reply in this shape, so no batch comes back garbled
+SCHEMA = {
+    "type": "object",
+    "properties": {"labels": {"type": "array", "items": {
+        "type": "object",
+        "properties": {"id": {"type": "string"},
+                       "primary_reason": {"type": "string", "enum": CATEGORIES},
+                       "enrollment_problem": {"type": "string", "enum": YN}},
+        "required": ["id", "primary_reason", "enrollment_problem"],
+        "additionalProperties": False}}},
+    "required": ["labels"],
+    "additionalProperties": False,
+}
+
 
 class LLM:
     def __init__(self):
@@ -53,10 +69,44 @@ class LLM:
         self.interval = float(os.getenv("LLM_MIN_INTERVAL", "3"))
         self.json_mode = True
         self.last = 0.0
-        if not self.base or not self.model:
+        self.claude = self.model.startswith("claude")
+        self.tokens = [0, 0]  # input, output (Claude only)
+        if not self.model or not (self.base or self.claude):
             raise SystemExit("Set LLM_BASE_URL and LLM_MODEL (and LLM_API_KEY) in .env; see .env.example.")
+        if self.claude:
+            import anthropic
+            if not os.getenv("ANTHROPIC_API_KEY"):
+                raise SystemExit("Set ANTHROPIC_API_KEY in .env to use a Claude model.")
+            self.client = anthropic.Anthropic(max_retries=6)  # retries 429, 5xx and dropped connections
+
+    def chat_claude(self, user):
+        import anthropic
+        wait = self.interval - (time.monotonic() - self.last)
+        if wait > 0:
+            time.sleep(wait)
+        self.last = time.monotonic()
+        try:
+            r = self.client.messages.create(
+                model=self.model, max_tokens=16000, system=SYSTEM,
+                messages=[{"role": "user", "content": user}],
+                # low effort: a short classification needs little thinking, and thinking is billed
+                output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}})
+        except anthropic.AuthenticationError:
+            raise SystemExit("Claude rejected ANTHROPIC_API_KEY; check the key in .env.")
+        except anthropic.BadRequestError as e:  # e.g. credit balance too low
+            raise SystemExit(f"Claude refused the request: {e.message}")
+        except anthropic.APIStatusError as e:
+            raise SystemExit(f"Claude HTTP {e.status_code} after retries: {e.message}. "
+                             "Finished batches are saved; re-run later.")
+        except anthropic.APIConnectionError:
+            raise SystemExit("Could not reach Claude after retries. Finished batches are saved; re-run later.")
+        self.tokens[0] += r.usage.input_tokens
+        self.tokens[1] += r.usage.output_tokens
+        return next((b.text for b in r.content if b.type == "text"), "")
 
     def chat(self, user, attempts=6):
+        if self.claude:
+            return self.chat_claude(user)
         body = {"model": self.model, "temperature": 0,
                 "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}]}
         if self.json_mode:
@@ -194,6 +244,8 @@ def main():
         done.to_csv(out, index=False)
         bad = res["primary_reason"].isna().sum()
         print(f"  {min(start + size, len(todo)):,}/{len(todo):,}" + (f"  ({bad} unparsed)" if bad else ""))
+    if llm.claude:
+        print(f"tokens this run: {llm.tokens[0]:,} input, {llm.tokens[1]:,} output")
     print("done")
 
 
