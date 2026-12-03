@@ -1,5 +1,6 @@
 """Helpers for the stop-reason labeling (notebook 07): the labeling guide, label sheets,
 agreement, gold labels and weighted precision/recall."""
+import hashlib
 import importlib.util
 import re
 from itertools import combinations
@@ -12,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GUIDE = ROOT / "docs" / "stop_reason_labeling_guide.md"
 LABEL_DIR = ROOT / "data" / "labels" / "stop_reasons"
 LLM_DIR = LABEL_DIR / "llm"
+STOP_REASON_LABELS = LLM_DIR / "all_claude-haiku-5-5_batch-100.csv"  # the labeler chosen in notebook 07
 
 ANNOTATORS = ["manish", "neha", "shweta", "sushma"]
 CATEGORIES = ["enrollment", "safety", "efficacy", "funding", "business",
@@ -28,6 +30,11 @@ def normalize(text):
     if not isinstance(text, str):
         return ""
     return re.sub(r"\s+", " ", text.lower()).strip().strip(" .;,:!")
+
+
+def text_id(text):
+    """The id of a why_stopped text in all_texts.csv and the LLM label files."""
+    return hashlib.sha1(normalize(text).encode()).hexdigest()[:12]
 
 
 def to_v0_scale(code):

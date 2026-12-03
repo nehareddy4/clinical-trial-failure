@@ -40,13 +40,14 @@ The extraction date is recorded in `data/raw/SNAPSHOT.txt`.
 
 - **Cohort:** interventional trials with `start_date` from 2008-01-01 to 2020-12-31
   (change `START`/`END` in `scripts/02_extract.py`).
-- **label = 1:** status TERMINATED and `why_stopped` is about enrollment/accrual.
+- **label = 1:** status TERMINATED and the stop reason is enrollment.
 - **label = 0:** status COMPLETED.
 - **label = NaN:** other stop reasons, withdrawn, still running, unknown. These rows are kept
   for the statistical and competing-risks analysis but excluded from the classifier.
 
-`stop_reason` is a first-pass keyword classifier (v0) in `scripts/03_build_dataset.py`.
-The labeling workstream will validate it against hand labels and replace it.
+`stop_reason` is the main reason Claude Haiku 5.5 gave each `why_stopped` text, validated against our
+hand labels in notebook 07. Terminated trials with no `why_stopped` are `not_reported`. `stop_reason_v0`,
+the first-pass keyword rules in `scripts/03_build_dataset.py`, is kept for comparison.
 
 ## Stop-reason labeling (notebook 07)
 
@@ -61,24 +62,16 @@ Read `docs/stop_reason_labeling_guide.md` first, then fill in your sheet in
 ```
 On Windows use `.venv\Scripts\python` in place of `.venv/bin/python`.
 
-### LLM labels for every terminated trial (split four ways)
+### LLM labels for every terminated trial
 
-Gemini's free tier allows 20 requests a day per Google account. At 100 texts per request that's up to 2,000
-texts a day, so the 13,151 distinct `why_stopped` texts in `data/labels/stop_reasons/all_texts.csv` are split into
-four shards of about 3,300, one per person.
+Claude Haiku 5.5 labeled all 13,151 distinct `why_stopped` texts in `data/labels/stop_reasons/all_texts.csv`
+(`llm/all_claude-haiku-5-5_batch-100.csv`) and the 500 sample texts notebook 07 scores it on
+(`llm/sample_claude-haiku-5-5_batch-100.csv`). `scripts/03_build_dataset.py` joins these labels to the trials,
+so after the labels change, rerun step 3 of the pipeline and then the notebooks.
 
-1. Create a free API key at aistudio.google.com with your own Google account. Copy the Gemini lines from
-   `.env.example` into your `.env` (including `LLM_BATCH_SIZE=100`) and paste in your key.
-2. Once a day, run your shard (k = 1, 2, 3 or 4):
-   ```bash
-   .venv/bin/python scripts/stop_reason_llm.py all --shard k/4
-   ```
-   It stops by itself when the day's quota is used up and continues where it left off next time. A shard takes
-   at least 2 days: when Gemini is busy, timed-out requests seem to count toward the 20 as well.
-3. After each run, commit and push `data/labels/stop_reasons/llm/all_gemini-3-8-flash_batch-100_shard-k-of-4.csv`.
-
-Don't change the model or `LLM_BATCH_SIZE`: the labels have to come from the same setup notebook 07 validates
-(`sample_gemini-3-8-flash_batch-100.csv`). Gemini 2.5 Flash, used at first, is no longer available to new API keys.
+To relabel, put `ANTHROPIC_API_KEY` in `.env` (paid API) and set `LLM_MODEL=claude-haiku-5-5`,
+`LLM_MIN_INTERVAL=1` and `LLM_BATCH_SIZE=100`, then run `stop_reason_llm.py sample` and `stop_reason_llm.py all`.
+The Gemini files in `llm/` are from earlier free-tier attempts and aren't used.
 
 ## Leakage warning
 

@@ -10,14 +10,18 @@ md, code = nbf.v4.new_markdown_cell, nbf.v4.new_code_cell
 cells = [
 md("""# 07 — Stop-reason validation
 
-**Question:** How accurate is the v0 keyword classifier that defines our outcome (`label = 1` = terminated for
-low enrollment), and can a free-tier LLM label stop reasons as well as we do?
+**Question:** How accurate is the v0 keyword classifier that first defined our outcome (`label = 1` = terminated
+for low enrollment), and can an LLM label stop reasons as well as we do?
+
+The LLM that passes this check (Claude Haiku 5.5) labeled all 13,151 distinct stop reasons, and its labels now
+define `stop_reason` and `label` in `scripts/03_build_dataset.py`. The keyword version is kept as `stop_reason_v0`.
 
 **Inputs**
 - `data/labels/stop_reasons/sample.csv`: 500 distinct `why_stopped` texts, stratified by v0 category, with weights
   (`scripts/stop_reason_sheets.py`)
 - `data/labels/stop_reasons/sheet_<name>.xlsx`: our hand labels, following `docs/stop_reason_labeling_guide.md`
-- `data/labels/stop_reasons/llm/sample_<model>.csv`: LLM labels (`scripts/stop_reason_llm.py sample`)
+- `data/labels/stop_reasons/llm/sample_<model>.csv`: LLM labels for the sample (`scripts/stop_reason_llm.py sample`)
+- `data/labels/stop_reasons/llm/all_<model>.csv`: LLM labels for every distinct text (`scripts/stop_reason_llm.py all`)
 
 **Weights.** Each sampled text is weighted by the number of terminated trials that share it, so weighted precision
 and recall describe all 18,303 terminated trials with a stop reason. Some strata were oversampled, so unweighted
@@ -30,8 +34,9 @@ import pandas as pd
 
 ROOT = Path.cwd().parent if Path.cwd().name == "notebooks" else Path.cwd()
 sys.path.insert(0, str(ROOT))
-from src.stop_reasons import (CATEGORIES, LABEL_DIR, LLM_DIR, V0_TO_GUIDE, agreement_table, binary_report,
-                              cohen_kappa, gold_labels, invalid_entries, read_sheets, to_v0_scale, valid)
+from src.stop_reasons import (CATEGORIES, LABEL_DIR, LLM_DIR, STOP_REASON_LABELS, V0_TO_GUIDE, agreement_table,
+                              binary_report, cohen_kappa, gold_labels, invalid_entries, read_sheets, to_v0_scale,
+                              valid)
 pd.set_option("display.max_colwidth", 120)
 
 sample = pd.read_csv(LABEL_DIR / "sample.csv")
@@ -58,15 +63,16 @@ md("""## 2. v0 problems visible before any labeling
 2. **Missed enrollment failures.** Texts like "No patient enter this study" match none of v0's keywords and end up
    in `other`."""),
 
-code("""t = pd.read_parquet(ROOT / "data/processed/trials.parquet", columns=["overall_status", "why_stopped", "stop_reason"])
+code("""t = pd.read_parquet(ROOT / "data/processed/trials.parquet",
+                    columns=["overall_status", "why_stopped", "stop_reason", "stop_reason_v0", "label"])
 term = t[t["overall_status"] == "TERMINATED"]
 neg = term["why_stopped"].fillna("").str.contains(
     r"\\b(?:not|no|unrelated|without)\\b[^.;]{0,40}(?:safety|adverse|toxicit|side effect)", case=False)
 print(f"Terminated trials whose text rules out a safety reason ('not due to safety', 'no safety concerns'): {neg.sum():,}")
-print(term.loc[neg, "stop_reason"].value_counts().to_string())
-print(f"\\n-> {(neg & term['stop_reason'].eq('safety')).sum():,} of {term['stop_reason'].eq('safety').sum():,} "
+print(term.loc[neg, "stop_reason_v0"].value_counts().to_string())
+print(f"\\n-> {(neg & term['stop_reason_v0'].eq('safety')).sum():,} of {term['stop_reason_v0'].eq('safety').sum():,} "
       "v0 'safety' labels sit on texts that rule safety out.")
-print(term.loc[neg & term["stop_reason"].eq("safety"), "why_stopped"].sample(6, random_state=0).to_string())"""),
+print(term.loc[neg & term["stop_reason_v0"].eq("safety"), "why_stopped"].sample(6, random_state=0).to_string())"""),
 
 md("""## 3. Labeling progress"""),
 
@@ -150,13 +156,13 @@ code("""if len(ev) >= 30:
     display(pd.crosstab(ev["v0_code"].rename("v0"), ev["gold_v0scale"].rename("gold")))
 
     print("\\nPositive class = enrollment  (weighted to all terminated trials, 95% stratified-bootstrap CI)")
-    rep, counts = binary_report(ev, "v0_code", "primary_reason")
-    display(rep); display(counts)
+    v0_rep, counts = binary_report(ev, "v0_code", "primary_reason")
+    display(v0_rep); display(counts)
 
     est_true = ev.loc[ev["primary_reason"] == "enrollment", "weight"].sum()
     est_v0 = ev.loc[ev["v0_code"] == "enrollment", "weight"].sum()
     print(f"Estimated terminated-for-enrollment trials: gold-based {est_true:,.0f} vs v0 {est_v0:,.0f} "
-          f"(v0 count in data: {(term['stop_reason'] == 'enrollment').sum():,})")
+          f"(v0 count in data: {(term['stop_reason_v0'] == 'enrollment').sum():,})")
 
     ev["gold_broad"] = np.where(ev["enrollment_problem"] == "Y", "enrollment", "no")
     rep_b, _ = binary_report(ev, "v0_code", "gold_broad")
@@ -175,10 +181,13 @@ code("""if len(ev) >= 30:
 md("""## 8. LLM labels vs gold (test split only)
 
 The prompt may be tuned on `dev` texts, so LLM results use `test` texts only, with v0 on the same texts for
-comparison. Each file in `data/labels/stop_reasons/llm/` is one model."""),
+comparison. Each file in `data/labels/stop_reasons/llm/` is one model. Gemini 2.5 Flash was tried first but is no
+longer available to new API keys, and Gemini 3.8 Flash was too overloaded to finish the sample, so Claude Haiku 5.5
+labeled every text."""),
 
 code("""llm_files = sorted(LLM_DIR.glob("sample_*.csv")) if LLM_DIR.exists() else []
 test = ev[ev["split"] == "test"] if len(ev) else ev
+chosen = STOP_REASON_LABELS.stem.removeprefix("all_")
 results = {}
 for f in llm_files:
     m = pd.read_csv(f, dtype=str).rename(columns={"id": "item_id", "primary_reason": "llm_reason",
@@ -188,27 +197,60 @@ for f in llm_files:
         continue
     rep, _ = binary_report(d, "llm_reason", "primary_reason")
     rep_v0, _ = binary_report(d, "v0_code", "primary_reason")
-    results[f.stem.removeprefix("sample_")] = {
+    name = f.stem.removeprefix("sample_")
+    results[name + (" (used)" if name == chosen else "")] = {
         "texts": len(d),
         "kappa_9codes": round(cohen_kappa(d["llm_reason"], d["primary_reason"]), 3),
         "kappa_enrollment_problem": round(cohen_kappa(d["llm_problem"], d["enrollment_problem"]), 3),
         "enrollment_precision": rep.loc["precision", "estimate"],
         "enrollment_recall": rep.loc["recall", "estimate"],
         "enrollment_f1": rep.loc["f1", "estimate"],
+        "f1_95ci": f"{rep.loc['f1', 'ci_low']:.3f}–{rep.loc['f1', 'ci_high']:.3f}",
         "v0_f1_same_texts": rep_v0.loc["f1", "estimate"],
     }
 if results:
-    display(pd.DataFrame(results).T)
+    llm_results = pd.DataFrame(results).T
+    display(llm_results)
 else:
     print("No LLM label file with >= 30 gold test texts yet. Run: python scripts/stop_reason_llm.py sample")"""),
 
-md("""## 9. Summary
+md("""## 9. Labels for every terminated trial
 
-*To fill in after labeling:* human agreement (section 5), v0 precision and recall (section 7), and how close the
-LLM gets to human agreement (section 8).
+The chosen LLM's labels are joined to each terminated trial through its normalized `why_stopped` text (`text_id` in
+`src/stop_reasons.py`). Terminated trials with no text are `not_reported`. Rows are v0, columns the LLM."""),
 
-**Before labeling:** about half of v0's `safety` labels are on texts that rule safety out, and some enrollment
-failures with no matching keyword fall into `other`."""),
+code("""print(f"LLM labels: {STOP_REASON_LABELS.name}")
+display(pd.crosstab(term["stop_reason_v0"].rename("v0"), term["stop_reason"].rename("LLM"),
+                    margins=True, margins_name="total"))
+llm_enr, v0_enr = term["stop_reason"].eq("enrollment"), term["stop_reason_v0"].eq("enrollment")
+completed = (t["overall_status"] == "COMPLETED").sum()
+print(f"Terminated for enrollment: LLM {llm_enr.sum():,}, v0 {v0_enr.sum():,} (both {(llm_enr & v0_enr).sum():,}, "
+      f"LLM only {(llm_enr & ~v0_enr).sum():,}, v0 only {(~llm_enr & v0_enr).sum():,})")
+print(f"Failure rate among labeled trials: LLM {llm_enr.sum() / (llm_enr.sum() + completed):.2%}, "
+      f"v0 {v0_enr.sum() / (v0_enr.sum() + completed):.2%}")"""),
+
+md("""## 10. Summary"""),
+
+code("""used = llm_results.loc[f"{chosen} (used)"]
+print(f"Human agreement, {int(human.loc['items'].iloc[0])} overlap texts (Fleiss kappa): "
+      f"{human.loc['fleiss_kappa', 'primary_reason (9 codes)']:.2f} for the 9 codes, "
+      f"{human.loc['fleiss_kappa', 'enrollment vs not (main label)']:.2f} for enrollment vs not")
+print(f"v0 keywords, all gold texts: enrollment precision {v0_rep.loc['precision', 'estimate']:.3f}, "
+      f"recall {v0_rep.loc['recall', 'estimate']:.3f}, F1 {v0_rep.loc['f1', 'estimate']:.3f} "
+      f"({v0_rep.loc['f1', 'ci_low']:.3f}–{v0_rep.loc['f1', 'ci_high']:.3f})")
+print(f"{chosen}, {int(used['texts'])} test texts: enrollment precision {used['enrollment_precision']:.3f}, "
+      f"recall {used['enrollment_recall']:.3f}, F1 {used['enrollment_f1']:.3f} ({used['f1_95ci']}); "
+      f"kappa {used['kappa_9codes']:.2f} for the 9 codes (v0 F1 on the same texts {used['v0_f1_same_texts']:.3f})")"""),
+
+md("""- **We agree with each other well but not perfectly.** That agreement is the ceiling for any labeler.
+- **v0 misses in both directions.** It takes the first keyword it finds, so negations ("not due to safety") and
+  staffing problems caught by "recruit" become false labels, and enrollment failures without a keyword ("No patient
+  enter this study") fall into `other`.
+- **The LLM agrees with our gold labels about as well as we agree with each other**, and its enrollment F1 is well
+  above v0's on the same texts. Its labels define the outcome from here on; v0 stays in the data as
+  `stop_reason_v0` for comparison.
+- Changing labelers moves about one in six of v0's enrollment terminations to other reasons (COVID most often) and adds
+  enrollment terminations v0 had filed under `other` (section 9)."""),
 ]
 
 nb["cells"] = cells
