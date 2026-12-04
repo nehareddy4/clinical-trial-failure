@@ -73,6 +73,20 @@ To relabel, put `ANTHROPIC_API_KEY` in `.env` (paid API) and set `LLM_MODEL=clau
 `LLM_MIN_INTERVAL=1` and `LLM_BATCH_SIZE=100`, then run `stop_reason_llm.py sample` and `stop_reason_llm.py all`.
 The Gemini files in `llm/` are from earlier free-tier attempts and aren't used.
 
+## Streamlit tool
+
+Paste a trial's eligibility criteria and design to see its predicted risk of termination for low enrollment, the
+features driving it, and how the risk changes when a restriction or criteria line is removed. It uses notebook 09's
+model C, rebuilt by `scripts/train_app_model.py` (needs `trials.parquet` and the outputs of notebooks 03 and 04).
+
+```bash
+.venv/bin/python scripts/train_app_model.py   # about a minute; saves models/app_model.json
+.venv/bin/streamlit run app.py                # opens http://localhost:8501
+```
+
+Loading a registered trial by NCT ID needs `data/processed/trials.parquet` and `disease_area.parquet`; everything
+else needs only `models/`.
+
 ## Leakage warning
 
 These columns describe the trial's **final** state, not what was known at the start.
@@ -88,7 +102,9 @@ Do not use them as model features as-is:
 
 ```
 src/db.py                   AACT connection (reads .env)
+src/features.py             model features for one trial (used by the Streamlit tool)
 scripts/01..03              data pipeline
+app.py, models/             Streamlit tool and its model
 data/raw/                   extracted tables (git-ignored)
 data/processed/             analysis dataset (git-ignored)
 data/labels/                hand and LLM labels (committed)

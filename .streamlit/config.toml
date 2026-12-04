@@ -1,0 +1,10 @@
+# Look of the Streamlit tool (app.py). Light and dark follow the viewer's system setting.
+[theme]
+headingFont = "serif"
+headingFontWeights = 600
+
+[theme.light]
+primaryColor = "#0f6e74"
+
+[theme.dark]
+primaryColor = "#5cc4c9"

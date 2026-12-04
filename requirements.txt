@@ -13,3 +13,4 @@ statsmodels==0.15.0
 scikit-learn==1.9.1
 xgboost==3.4.1
 anthropic==2.16.0
+streamlit==1.68.0
