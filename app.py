@@ -9,6 +9,7 @@ Run:
 import hashlib
 import json
 from pathlib import Path
+from sklearn.feature_extraction.text import TfidfVectorizer
 
 import altair as alt
 import numpy as np
@@ -178,6 +179,17 @@ def lookup(nct):
         return None
     a = pd.read_parquet(AREA, filters=[("nct_id", "==", nct)])
     return {**t.iloc[0].to_dict(), **(a.iloc[0].to_dict() if len(a) else {})}
+
+@st.cache_resource(show_spinner="Finding similar trials")
+def similar_index():
+    """TF-IDF index of the criteria of every labeled trial, for the 'Similar past trials' tab."""
+    cols = ["nct_id", "criteria", "label", "phase", "lead_sponsor_class", "start_year"]
+    past = pd.read_parquet(TRIALS, columns=cols)
+    past = past[past["label"].notna() & past["criteria"].fillna("").str.len().gt(100)].reset_index(drop=True)
+    past = past.merge(pd.read_parquet(AREA, columns=["nct_id", "primary_area"]), on="nct_id", how="left")
+    vec = TfidfVectorizer(stop_words="english", min_df=5, max_features=50000, sublinear_tf=True)
+    X = vec.fit_transform(past["criteria"])
+    return past.drop(columns="criteria"), vec, X
 
 
 def known(v):
@@ -353,8 +365,9 @@ with right, st.container(border=True):
 # ---------- explore ----------
 
 st.subheader("Explore the prediction", anchor=False)
-groups_tab, factors_tab, relax_tab, edit_tab, about_tab = st.tabs(
-    ["Compared with other trials", "Every factor", "Relax a restriction", "Edit line by line", "About the model"])
+groups_tab, factors_tab, relax_tab, edit_tab, similar_tab, about_tab = st.tabs(
+    ["Compared with other trials", "Every factor", "Relax a restriction", "Edit line by line",
+     "Similar past trials", "About the model"])
 
 with groups_tab:
     g = groups.assign(group=np.arange(1, 11), failed_pct=lambda d: d.failed * 100,
@@ -494,6 +507,37 @@ with edit_tab:
                 st.dataframe(pd.DataFrame(changed), hide_index=True)
             with st.expander("Criteria with these lines removed"):
                 st.code(new_text, language=None)
+
+with similar_tab:
+    if not (TRIALS.exists() and AREA.exists()):
+        st.info("This needs data/processed/trials.parquet and disease_area.parquet on this computer.")
+    elif not criteria.strip():
+        st.info("Paste criteria above to find similar past trials.")
+    else:
+        past, vec, X = similar_index()
+        sims = (X @ vec.transform([criteria]).T).toarray().ravel()
+        cand = past.assign(similarity=sims)
+        if st.toggle("Only trials in the same primary disease area", value=True):
+            cand = cand[cand["primary_area"] == row["primary_area"]]
+        if loaded:                                   # don't show the loaded trial itself
+            cand = cand[cand["nct_id"] != loaded["nct"]]
+        top = cand.nlargest(10, "similarity")
+
+        st.markdown("These are the past trials whose eligibility criteria are most similar to yours, "
+                    "and what happened to each of them.")     
+        st.dataframe(pd.DataFrame({
+            "Trial": "https://clinicaltrials.gov/study/" + top["nct_id"],
+            "Similarity": top["similarity"],
+            "What happened": np.where(top["label"] == 1, "Stopped: low enrollment", "Completed"),
+            "Phase": [value_name("phase", str(v)) for v in top["phase"].fillna("missing")],
+            "Sponsor": [value_name("lead_sponsor_class", str(v)) for v in top["lead_sponsor_class"].fillna("missing")],
+            "Started": top["start_year"].astype("Int64"),
+        }), hide_index=True, column_config={
+            "Trial": st.column_config.LinkColumn(display_text=r"https://clinicaltrials\.gov/study/(.*)"),
+            "Similarity": st.column_config.ProgressColumn(format="%.2f", min_value=0, max_value=1)})
+        st.caption("Similarity measures how much the criteria share the same important words (TF-IDF, 0 to 1). "
+                   "These are separate from the model's prediction and 10 trials is a small sample, so read "
+                   "them as examples, not as a second estimate.")
 
 with about_tab:
     t = meta["test"]
