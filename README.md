@@ -1,14 +1,15 @@
 ## Summary
-Clinical trials can fail the people they are meant to serve at two points: when a trial cannot enroll enough participants, and when enrolled participants are lost before it ends. Among trials that report why they stopped, insufficient enrollment is the most common reason, wasting funding and delaying new therapies. Designers directly control eligibility criteria, the rules that decide who can join, and strict or complex criteria may shrink the eligible pool and narrow who takes part. Yet designers have little evidence before launch of whether their criteria put a trial at risk. Retention raises a parallel problem: low loss to follow-up (LTFU) is read as a mark of trial quality, but this benchmark ignores participants lost to systemic disadvantage, so no realistic rate exists for the populations with the highest disease burden.
+Clinical trials can fail the people they are meant to serve in two ways: a trial cannot enroll enough participants, or the people it does enroll do not reflect the community around its sites. Among trials that report why they stopped, insufficient enrollment is the most common reason, wasting funding and delaying new therapies. Designers directly control eligibility criteria, the rules that decide who can join, and strict or complex criteria may shrink the eligible pool and narrow who takes part. Yet designers have little evidence before launch of whether their criteria put a trial at risk.
 
-We use AACT, a free, daily-updated copy of ClinicalTrials.gov with each trial's status, stop reason, design, sponsor, sites, participant flow, and eligibility text. The main cohort is the 231,776 interventional trials started from 2008 to 2020; a focused component examines U.S. chronic kidney disease (CKD) trials linked to census-tract data on travel burden, household resources, and neighborhood disadvantage. Using only information available when a trial starts, we will (1) identify trial characteristics associated with termination for low enrollment, (2) turn eligibility text into measurable features and test whether they predict enrollment failure beyond the disease studied and shape who enrolls, and (3) map where disease burden, participation barriers, and scarce support resources coincide to build a context-adjusted LTFU benchmark. A Streamlit tool will flag high-risk criteria, show how relaxing one changes predicted risk, and report realistic retention for a trial's sites.
+We use two data sources. The first is AACT, a free copy of ClinicalTrials.gov with each trial's status, stop reason, design, sponsor, sites, eligibility text, and, for trials that posted results, enrolled demographics (snapshot frozen Oct 7, 2026). The main cohort is the 231,776 interventional trials started from 2008 to 2020. The second is the U.S. Census Bureau's American Community Survey (ACS 5-year estimates, 2016-2020, county level), linked to trial sites through the Census 2020 ZIP-to-county relationship file. It gives the sex, race, Hispanic ethnicity and age makeup of the population around each site.
+
+The main component studies enrollment failure. Using only information available when a trial starts, we (1) identify trial characteristics associated with termination for low enrollment, and (2) turn eligibility text into measurable features and test whether they predict enrollment failure beyond the disease studied. The focused component studies representation in U.S.-only trials (every listed site in the U.S.) that posted standard NIH/OMB enrolled demographics, mostly completed trials. It compares each trial's enrolled share with the ACS share of its site counties, summarized as a participation-to-prevalence ratio (PPR) and tests whether stricter eligibility is linked to under-representation. A Streamlit tool flags high risk criteria and shows how relaxing one changes predicted risk.
 
 
 # Predicting Clinical Trial Enrollment Failure
 
-Capstone project using the AACT database (ClinicalTrials.gov) to predict whether a
-trial will be terminated for low enrollment, and how much eligibility criteria matter.
-The proposal is in `docs/`.
+This project using the AACT database (ClinicalTrials.gov) to predict whether a
+trial will be terminated for low enrollment, and to test whether stricter eligibility criteria are linked to failure and to who ends up enrolled. Related documents (reports and presentations) are in `docs/`.
 
 ## Data setup
 
@@ -29,12 +30,14 @@ cp .env.example .env      # then put your AACT username/password in .env
 .venv/bin/python scripts/01_test_connection.py   # check login, see status counts and table list
 .venv/bin/python scripts/02_extract.py           # pull cohort tables to data/raw/*.parquet
 .venv/bin/python scripts/03_build_dataset.py     # build data/processed/trials.parquet
+.venv/bin/python scripts/04_extract_representation.py   # results tables for the representation analysis (notebook 06)
 ```
 
 Step 2 downloads roughly a few hundred MB and can take 10–30 minutes.
 To keep everyone on the **same data**, one person runs step 2 and shares
 `data/raw/` (e.g. on a shared drive) instead of everyone extracting on a different day.
-The extraction date is recorded in `data/raw/SNAPSHOT.txt`.
+The extraction date is recorded in data/raw/SNAPSHOT.txt. Our snapshot was frozen on Oct 7, 2026. If you use conda, run python wherever you see .venv/bin/python.
+
 
 ## Cohort and label
 
@@ -86,6 +89,30 @@ model C, rebuilt by `scripts/train_app_model.py` (needs `trials.parquet` and the
 
 Loading a registered trial by NCT ID needs `data/processed/trials.parquet` and `disease_area.parquet`; everything
 else needs only `models/`.
+
+## Notebooks
+
+| # | Notebook |
+|---|---|
+| 00 | `00_data_snapshot`: the AACT tables, how they link, one trial followed through |
+| 01 | `01_eda`: exploratory analysis |
+| 02 | `02_geospatial`: where trials and sites are |
+| 03 | `03_eligibility_features`: 12 restriction flags and a strictness score (0-12) |
+| 04 | `04_disease_area`: disease-area groups |
+| 05 | `05_baseline_model`: three logistic models (design, + disease area, + eligibility) |
+| 06 | `06_representation_data`: enrolled demographics for U.S.-only trials |
+| 07 | `07_stop_reason_validation`: checks the LLM labels against hand labels |
+| 08 | `08_census_linking`: links sites to Census counties and computes PPR |
+| 09 | `09_full_model_shap`: XGBoost and SHAP |
+| 10 | `10_survival_models`: time to termination, with competing risks |
+
+Models are trained on trials that started 2008-2016 and tested on 2017-2020.
+
+## Representation analysis
+
+For each U.S.-only trial, `PPR = enrolled share / local population share`, where the local population comes from the Census counties around its sites (ACS 5-year estimates, 2016-2020). Below 0.8 is under-representation, above 1.2 is over-representation. Only trials that posted standard NIH/OMB demographics are included, so this set
+is mostly completed trials. 
+
 
 ## Leakage warning
 
