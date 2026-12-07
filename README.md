@@ -76,6 +76,19 @@ To relabel, put `ANTHROPIC_API_KEY` in `.env` (paid API) and set `LLM_MODEL=clau
 `LLM_MIN_INTERVAL=1` and `LLM_BATCH_SIZE=100`, then run `stop_reason_llm.py sample` and `stop_reason_llm.py all`.
 The Gemini files in `llm/` are from earlier free-tier attempts and aren't used.
 
+## Rule-flag check
+
+Notebook 03's 12 restriction flags come from keyword searches. To measure how often they are right, we hand-label
+160 labeled trials (80 cancer, 80 other, weighted back to all labeled trials) and compare. Read
+`docs/rule_flag_labeling_guide.md` first, then fill in `data/labels/rule_flags/sheet_<name>.xlsx`: each trial has a
+row of 12 Y/N cells with its criteria underneath. Trials 1–12 are on everyone's sheet, to measure agreement. Commit
+only your own sheet.
+
+```bash
+.venv/bin/python scripts/rule_flag_setup.py   # already run; draws the sample and writes the sheets
+.venv/bin/python scripts/rule_flag_score.py   # agreement, per-rule precision/recall/F1, and the disagreements
+```
+
 ## Streamlit tool
 
 Paste a trial's eligibility criteria and design to see its predicted risk of termination for low enrollment, the
